@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "624684152105",
+    "project_id": "gallery-live-jayesh",
+    "storage_bucket": "gallery-live-jayesh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624684152105:android:bc5fb4e20596aa12a13338",
+        "android_client_info": {
+          "package_name": "com.example.gallery_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaMUmZvgx23hpDFsd3Pm2Lvortdc2abLU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
